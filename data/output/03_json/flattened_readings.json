@@ -1,0 +1,38 @@
+[
+  {
+    "station_id": "001",
+    "location": "Newcastle",
+    "date": "2026-10-15",
+    "time": "09:00",
+    "temperature_c": 12.5,
+    "humidity_percent": 78,
+    "wind_speed_kmh": 16.4
+  },
+  {
+    "station_id": "001",
+    "location": "Newcastle",
+    "date": "2026-10-15",
+    "time": "10:00",
+    "temperature_c": 13.1,
+    "humidity_percent": 75,
+    "wind_speed_kmh": 18.2
+  },
+  {
+    "station_id": "002",
+    "location": "Morpeth",
+    "date": "2026-10-15",
+    "time": "09:00",
+    "temperature_c": 11.8,
+    "humidity_percent": 81,
+    "wind_speed_kmh": 12.6
+  },
+  {
+    "station_id": "002",
+    "location": "Morpeth",
+    "date": "2026-10-15",
+    "time": "10:00",
+    "temperature_c": 12.4,
+    "humidity_percent": 79,
+    "wind_speed_kmh": 14.1
+  }
+]

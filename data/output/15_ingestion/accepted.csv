@@ -1,0 +1,7 @@
+source,source_id,data_kind,retrieval_mode,source_file,location,timestamp,temperature_c,humidity_percent,wind_speed_kmh
+local_csv,001,station observation,local file,weather_readings_extended.csv,Newcastle,2026-10-15T09:00:00Z,12.5,78.0,16.4
+local_csv,002,station observation,local file,weather_readings_extended.csv,Morpeth,2026-10-15T09:00:00Z,11.8,81.0,12.6
+local_csv,009,station observation,local file,weather_readings_extended.csv,"Newcastle, Quayside",2026-10-15T10:00:00Z,13.8,74.0,19.6
+local_csv,010,station observation,local file,weather_readings_extended.csv,Durham,2026-10-15T11:00:00Z,14.1,72.0,11.5
+local_csv,016,station observation,local file,weather_readings_extended.csv,Café Weather Station,2026-10-15T11:00:00Z,16.1,65.0,4.8
+Open-Meteo,"54.9783,-1.6178",weather model estimate,fictional sample,sample_api_response.json,Newcastle upon Tyne,2026-12-02T00:15:00Z,10.0,86.0,19.8

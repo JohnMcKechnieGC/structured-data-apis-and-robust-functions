@@ -1,0 +1,4 @@
+station_id,location,timestamp,temperature_c,humidity_percent,wind_speed_kmh
+001,Newcastle,2026-10-15 10:00:00+00:00,13.1,75,18.2
+004,"Newcastle, Quayside",2026-10-15 10:00:00+00:00,13.8,74,19.6
+005,Café Weather Station,2026-10-15 10:00:00+00:00,15.2,68,5.4

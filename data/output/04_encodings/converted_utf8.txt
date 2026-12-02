@@ -1,0 +1,2 @@
+Café temperature: 18°C
+Equipment cost: £250

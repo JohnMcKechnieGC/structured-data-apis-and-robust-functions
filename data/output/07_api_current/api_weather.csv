@@ -1,0 +1,2 @@
+source,retrieval_mode,location,timestamp,temperature_c,humidity_percent,wind_speed_kmh
+Open-Meteo,fictional sample,Newcastle upon Tyne,2026-12-02T00:15:00Z,10,86,19.8

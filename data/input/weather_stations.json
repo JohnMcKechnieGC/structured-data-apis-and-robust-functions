@@ -1,0 +1,56 @@
+{
+  "network": "North East Weather Network",
+  "date": "2026-10-15",
+  "units": {
+    "temperature": "C",
+    "humidity": "%",
+    "wind_speed": "km/h"
+  },
+  "stations": [
+    {
+      "station_id": "001",
+      "location": "Newcastle",
+      "operational": true,
+      "readings": [
+        {
+          "time": "09:00",
+          "temperature": 12.5,
+          "humidity": 78,
+          "wind_speed": 16.4
+        },
+        {
+          "time": "10:00",
+          "temperature": 13.1,
+          "humidity": 75,
+          "wind_speed": 18.2
+        }
+      ]
+    },
+    {
+      "station_id": "002",
+      "location": "Morpeth",
+      "operational": true,
+      "readings": [
+        {
+          "time": "09:00",
+          "temperature": 11.8,
+          "humidity": 81,
+          "wind_speed": 12.6
+        },
+        {
+          "time": "10:00",
+          "temperature": 12.4,
+          "humidity": 79,
+          "wind_speed": 14.1
+        }
+      ]
+    },
+    {
+      "station_id": "003",
+      "location": "Hexham",
+      "operational": false,
+      "readings": []
+    }
+  ]
+}
+

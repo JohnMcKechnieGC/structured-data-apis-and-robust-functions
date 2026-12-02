@@ -1,0 +1,74 @@
+[
+  {
+    "line_number": 4,
+    "reason": "Humidity must be between 0 and 100.",
+    "original_record": {
+      "station_id": "003",
+      "location": "Hexham",
+      "timestamp": "2026-10-15T09:00:00Z",
+      "temperature_c": "10.2",
+      "humidity_percent": "145",
+      "wind_speed_kmh": "9.5"
+    }
+  },
+  {
+    "line_number": 5,
+    "reason": "Temperature is missing.",
+    "original_record": {
+      "station_id": "004",
+      "location": "Newcastle",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "",
+      "humidity_percent": "75",
+      "wind_speed_kmh": "18.2"
+    }
+  },
+  {
+    "line_number": 6,
+    "reason": "Temperature is not numerical: 'unknown'",
+    "original_record": {
+      "station_id": "005",
+      "location": "Morpeth",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "unknown",
+      "humidity_percent": "79",
+      "wind_speed_kmh": "14.1"
+    }
+  },
+  {
+    "line_number": 7,
+    "reason": "Wind speed must be between 0 and 300.",
+    "original_record": {
+      "station_id": "006",
+      "location": "Hexham",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "11.3",
+      "humidity_percent": "82",
+      "wind_speed_kmh": "-10.2"
+    }
+  },
+  {
+    "line_number": 8,
+    "reason": "Location is missing.",
+    "original_record": {
+      "station_id": "007",
+      "location": "",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "13.8",
+      "humidity_percent": "74",
+      "wind_speed_kmh": "19.6"
+    }
+  },
+  {
+    "line_number": 9,
+    "reason": "Invalid UTC timestamp: 2026-02-30T10:00:00Z",
+    "original_record": {
+      "station_id": "008",
+      "location": "Durham",
+      "timestamp": "2026-02-30T10:00:00Z",
+      "temperature_c": "12.1",
+      "humidity_percent": "75",
+      "wind_speed_kmh": "10.4"
+    }
+  }
+]

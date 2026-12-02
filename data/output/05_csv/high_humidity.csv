@@ -1,0 +1,4 @@
+station_id,location,timestamp,temperature_c,humidity_percent,wind_speed_kmh
+002,Morpeth,2026-10-15T09:00:00Z,11.8,81,12.6
+003,Hexham,2026-10-15T09:00:00Z,10.2,85,9.5
+003,Hexham,2026-10-15T10:00:00Z,11.3,82,10.2

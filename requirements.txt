@@ -1,0 +1,4 @@
+# Install these packages in the .venv environment selected in VS Code.
+# pandas is used in notebook 06; ipykernel runs Python notebook cells.
+pandas>=2.2,<4
+ipykernel>=6,<8

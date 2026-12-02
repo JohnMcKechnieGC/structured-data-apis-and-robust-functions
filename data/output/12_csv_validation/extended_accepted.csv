@@ -1,0 +1,6 @@
+station_id,location,timestamp,temperature_c,humidity_percent,wind_speed_kmh
+001,Newcastle,2026-10-15T09:00:00Z,12.5,78.0,16.4
+002,Morpeth,2026-10-15T09:00:00Z,11.8,81.0,12.6
+009,"Newcastle, Quayside",2026-10-15T10:00:00Z,13.8,74.0,19.6
+010,Durham,2026-10-15T11:00:00Z,14.1,72.0,11.5
+016,Café Weather Station,2026-10-15T11:00:00Z,16.1,65.0,4.8

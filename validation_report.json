@@ -1,0 +1,97 @@
+{
+  "notebook_count": 15,
+  "code_cells_executed": 62,
+  "notebook_execution_errors": 0,
+  "mode": "Each notebook run separately using local sample files and the project's Python environment",
+  "student_setup": "VS Code; follow the setup steps in README.md",
+  "documentation_review": "Reviewed explanations, comments and docstrings; updated 84 cells across all 15 notebooks and revised the supporting files",
+  "python_version": "3.14.0",
+  "pandas_version": "3.1.2",
+  "introductory_unittest_tests": 5,
+  "regression_tests": 27,
+  "regression_failures": 0,
+  "regression_errors": 0,
+  "live_network_requests": "Not needed for these checks; simulated responses and errors were used to test network code",
+  "notebooks": [
+    {
+      "file": "01_reading_json_from_a_string.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "02_navigating_nested_json.ipynb",
+      "code_cells": 3,
+      "result": "passed"
+    },
+    {
+      "file": "03_reading_writing_and_flattening_json.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "04_understanding_file_encodings.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "05_reading_and_writing_csv.ipynb",
+      "code_cells": 5,
+      "result": "passed"
+    },
+    {
+      "file": "06_csv_analysis_with_pandas.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "07_retrieving_and_storing_api_data.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "08_processing_hourly_api_arrays.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "09_reusable_functions_type_hints_and_docstrings.ipynb",
+      "code_cells": 3,
+      "result": "passed"
+    },
+    {
+      "file": "10_handling_exceptions.ipynb",
+      "code_cells": 4,
+      "result": "passed"
+    },
+    {
+      "file": "11_validating_and_converting_measurements.ipynb",
+      "code_cells": 3,
+      "result": "passed"
+    },
+    {
+      "file": "12_validating_csv_and_quarantining_records.ipynb",
+      "code_cells": 7,
+      "result": "passed"
+    },
+    {
+      "file": "13_robust_api_retrieval_and_validation.ipynb",
+      "code_cells": 5,
+      "result": "passed"
+    },
+    {
+      "file": "14_testing_reusable_functions.ipynb",
+      "code_cells": 3,
+      "result": "passed"
+    },
+    {
+      "file": "15_complete_weather_ingestion_pipeline.ipynb",
+      "code_cells": 5,
+      "result": "passed"
+    }
+  ],
+  "expected_final_pipeline": {
+    "accepted": 6,
+    "rejected": 11,
+    "mean_temperature_c": 13.05
+  }
+}

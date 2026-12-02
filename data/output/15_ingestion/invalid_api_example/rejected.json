@@ -1,0 +1,199 @@
+[
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 4,
+    "reason": "Humidity must be between 0 and 100.",
+    "original_record": {
+      "station_id": "003",
+      "location": "Hexham",
+      "timestamp": "2026-10-15T09:00:00Z",
+      "temperature_c": "10.2",
+      "humidity_percent": "145",
+      "wind_speed_kmh": "9.5"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 5,
+    "reason": "Temperature is missing.",
+    "original_record": {
+      "station_id": "004",
+      "location": "Newcastle",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "",
+      "humidity_percent": "75",
+      "wind_speed_kmh": "18.2"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 6,
+    "reason": "Temperature is not numerical: 'unknown'",
+    "original_record": {
+      "station_id": "005",
+      "location": "Morpeth",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "unknown",
+      "humidity_percent": "79",
+      "wind_speed_kmh": "14.1"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 7,
+    "reason": "Wind speed must be between 0 and 300.",
+    "original_record": {
+      "station_id": "006",
+      "location": "Hexham",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "11.3",
+      "humidity_percent": "82",
+      "wind_speed_kmh": "-10.2"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 8,
+    "reason": "Location is missing.",
+    "original_record": {
+      "station_id": "007",
+      "location": "",
+      "timestamp": "2026-10-15T10:00:00Z",
+      "temperature_c": "13.8",
+      "humidity_percent": "74",
+      "wind_speed_kmh": "19.6"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 9,
+    "reason": "Invalid UTC timestamp: 2026-02-30T10:00:00Z",
+    "original_record": {
+      "station_id": "008",
+      "location": "Durham",
+      "timestamp": "2026-02-30T10:00:00Z",
+      "temperature_c": "12.1",
+      "humidity_percent": "75",
+      "wind_speed_kmh": "10.4"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 12,
+    "reason": "Station ID must contain three ASCII digits.",
+    "original_record": {
+      "station_id": "11",
+      "location": "Newcastle",
+      "timestamp": "2026-10-15T11:00:00Z",
+      "temperature_c": "13.2",
+      "humidity_percent": "76",
+      "wind_speed_kmh": "15.2"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 13,
+    "reason": "Temperature must be finite.",
+    "original_record": {
+      "station_id": "012",
+      "location": "Hexham",
+      "timestamp": "2026-10-15T11:00:00Z",
+      "temperature_c": "NaN",
+      "humidity_percent": "82",
+      "wind_speed_kmh": "8.4"
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 14,
+    "reason": "Missing or invalid field: wind_speed_kmh",
+    "original_record": {
+      "station_id": "013",
+      "location": "Morpeth",
+      "timestamp": "2026-10-15T11:00:00Z",
+      "temperature_c": "12.8",
+      "humidity_percent": "80",
+      "wind_speed_kmh": null
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 15,
+    "reason": "Unexpected record fields (possibly an extra CSV value).",
+    "original_record": {
+      "station_id": "014",
+      "location": "Durham",
+      "timestamp": "2026-10-15T11:00:00Z",
+      "temperature_c": "13.4",
+      "humidity_percent": "77",
+      "wind_speed_kmh": "12.2",
+      "null": [
+        "unexpected"
+      ]
+    }
+  },
+  {
+    "source": "local_csv",
+    "source_file": "weather_readings_extended.csv",
+    "stage": "validate_record",
+    "line_number": 16,
+    "reason": "Humidity must be between 0 and 100.",
+    "original_record": {
+      "station_id": "015",
+      "location": "Newcastle",
+      "timestamp": "2026-10-15T11:00:00Z",
+      "temperature_c": "13.0",
+      "humidity_percent": "101",
+      "wind_speed_kmh": "14.2"
+    }
+  },
+  {
+    "source": "Open-Meteo",
+    "source_file": "bad_api_sample.json",
+    "stage": "validate_response",
+    "reason": "Humidity must be between 0 and 100.",
+    "original_record": {
+      "latitude": 54.986767,
+      "longitude": -1.6222534,
+      "generationtime_ms": 0.0642538070678711,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 58,
+      "current_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "wind_speed_10m": "km/h"
+      },
+      "current": {
+        "time": "2026-12-02T00:15",
+        "interval": 900,
+        "temperature_2m": 10,
+        "relative_humidity_2m": 150,
+        "wind_speed_10m": 19.8
+      }
+    }
+  }
+]

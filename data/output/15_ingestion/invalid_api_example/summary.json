@@ -1,0 +1,8 @@
+{
+  "accepted": 5,
+  "rejected": 12,
+  "total_records_or_source_errors": 17,
+  "acceptance_percent": 29.41,
+  "mean_temperature_c": 13.66,
+  "api_mode": "fictional sample"
+}
